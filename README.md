@@ -54,6 +54,8 @@ This is a first beta. HDR and AV1 are not supported yet.
 - [PortalOwl for PC](https://portalowl.com/pc): what it does, downloads and checksums
 - [Set it up with Moonlight](https://portalowl.com/pc-guide), step by step
 - [PortalOwl compared with Sunshine](https://portalowl.com/guides/portalowl-vs-sunshine), including what it can't do yet
+- [All guides](https://portalowl.com/guides): Sunshine, Moonlight, Steam and Xbox
+- [Tawny](https://portalowl.com/tawny), our light browser for gamers
 - [The Android app](https://portalowl.com): coming soon, for your PC games and your Xbox
 
 ## Is it open source?
