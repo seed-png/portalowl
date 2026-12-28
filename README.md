@@ -6,7 +6,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 **It works with [Moonlight](https://moonlight-stream.org) today.** Our own app for Android TV, Google TV, Fire TV, phones and tablets is coming soon.
 
-**[Download the newest version](https://github.com/seed-png/portalowl/releases)** · [Setup guide](https://portalowl.com/pc-guide) · [portalowl.com](https://portalowl.com/pc)
+**[Download the newest version](https://github.com/seed-png/portalowl/releases)** · [Setup guide](https://portalowl.com/pc-guide) · **[Website: portalowl.com](https://portalowl.com)**
 
 ![PortalOwl on a gaming PC, ready to stream](pictures/home.webp)
 
@@ -48,6 +48,13 @@ Each release has a `SHA256SUMS` file, so you can check that your download is the
 | Intel | Not tested yet | Tested |
 
 This is a first beta. HDR and AV1 are not supported yet.
+
+## More on portalowl.com
+
+- [PortalOwl for PC](https://portalowl.com/pc): what it does, downloads and checksums
+- [Set it up with Moonlight](https://portalowl.com/pc-guide), step by step
+- [PortalOwl compared with Sunshine](https://portalowl.com/guides/portalowl-vs-sunshine), including what it can't do yet
+- [The Android app](https://portalowl.com): coming soon, for your PC games and your Xbox
 
 ## Is it open source?
 
