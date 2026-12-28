@@ -33,7 +33,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 Get the `.deb` (Ubuntu 24.04 or newer, Debian 13) or the `.rpm` (Fedora 45) from [Releases](https://github.com/seed-png/portalowl/releases). See the [setup guide](https://portalowl.com/pc-guide).
 
-If Sunshine, Apollo or another streaming host runs on the same PC, stop it first. They use the same network ports.
+You can keep Sunshine or Apollo on the same PC. PortalOwl uses other network ports when the usual ones are taken. If Moonlight doesn't list the PC a second time, add it by its address with `:50989` at the end.
 
 Each release has a `SHA256SUMS` file, so you can check that your download is the real one.
 
