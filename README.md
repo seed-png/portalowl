@@ -1,0 +1,60 @@
+# PortalOwl for PC
+
+Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type a PIN once, and start a game from the couch.
+
+**It works with [Moonlight](https://moonlight-stream.org) today.** Our own app for Android TV, Google TV, Fire TV, phones and tablets is coming soon.
+
+**[Download the newest version](https://github.com/seed-png/portalowl/releases)** · [Setup guide](https://portalowl.com/pc-guide) · [portalowl.com](https://portalowl.com/pc)
+
+![PortalOwl on a gaming PC, ready to stream](pictures/home.webp)
+
+## What it does
+
+- **Finds your games** from Steam, Epic, GOG and Xbox, and your emulators. You can stream the whole desktop too.
+- **Tests your graphics card** and picks the way to encode that works on it.
+- **Follows your network.** When it gets slower, the bitrate goes down so that the picture keeps moving.
+- **Keeps your game open** when you disconnect, so that you can go on where you stopped.
+- **Works with a controller.** You can use the whole window from the couch.
+- **Lets your AI agent help**, if you want that. Agents such as Claude Code, Codex or Cursor can find and fix problems. It's off until you turn it on.
+
+| Pair with a PIN | Pick your games |
+| --- | --- |
+| ![The PC asks for the PIN of a TV](pictures/pin.webp) | ![Games found on this PC](pictures/games.webp) |
+
+## Install
+
+**Windows 10 (1809 or newer) and Windows 11, 64-bit**
+
+1. Download `PortalOwl-Setup-0.1.0.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
+2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
+3. Open Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
+
+**Linux**
+
+Get the `.deb` (Ubuntu 24.04 or newer, Debian 13) or the `.rpm` (Fedora 45) from [Releases](https://github.com/seed-png/portalowl/releases). See the [setup guide](https://portalowl.com/pc-guide).
+
+If Sunshine, Apollo or another streaming host runs on the same PC, stop it first. They use the same network ports.
+
+Each release has a `SHA256SUMS` file, so you can check that your download is the real one.
+
+## What we have tested
+
+| Graphics | Windows | Linux |
+| --- | --- | --- |
+| AMD | Tested | Not tested yet |
+| NVIDIA | Tested | Not tested yet |
+| Intel | Not tested yet | Tested |
+
+This is a first beta. HDR and AV1 are not supported yet.
+
+## Is it open source?
+
+No. PortalOwl is free, but its code isn't public. This page is for downloads, news and problem reports. You may use it under the terms in [LICENSE.txt](LICENSE.txt). The open-source parts it uses are listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+## Something doesn't work?
+
+[Open an issue](https://github.com/seed-png/portalowl/issues) and tell us your graphics card, your system and the app you play with. In PortalOwl, **Settings > Fix problems** checks the most common causes.
+
+---
+
+Game names and covers in the pictures belong to their owners, who don't sponsor PortalOwl.
