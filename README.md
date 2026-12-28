@@ -1,5 +1,7 @@
 # PortalOwl for PC
 
+![PortalOwl: your PC games on your TV. Free for Windows and Linux, works with Moonlight](pictures/cover.jpg)
+
 Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type a PIN once, and start a game from the couch.
 
 **It works with [Moonlight](https://moonlight-stream.org) today.** Our own app for Android TV, Google TV, Fire TV, phones and tablets is coming soon.
