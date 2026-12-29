@@ -27,7 +27,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 **Windows 10 (1809 or newer) and Windows 11, 64-bit**
 
-1. Download `PortalOwl-Setup-0.1.0.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
+1. Download `PortalOwl-Setup-0.2.0.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
 2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
 3. Open Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
 
@@ -47,7 +47,7 @@ Each release has a `SHA256SUMS` file, so you can check that your download is the
 | NVIDIA | Tested | Tested on a laptop |
 | Intel | Not tested yet | Tested |
 
-This is a first beta. HDR and AV1 are not supported yet.
+This is an early beta. HDR and AV1 are new in 0.2.0 and work on Windows only for now. We tested both with an AMD Radeon RX 7900 GRE and our own Android app, not with Moonlight yet.
 
 ## More on portalowl.com
 
