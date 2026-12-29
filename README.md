@@ -43,8 +43,8 @@ Each release has a `SHA256SUMS` file, so you can check that your download is the
 
 | Graphics | Windows | Linux |
 | --- | --- | --- |
-| AMD | Tested | Not tested yet |
-| NVIDIA | Tested | Not tested yet |
+| AMD | Tested | Tested on a laptop |
+| NVIDIA | Tested | Tested on a laptop |
 | Intel | Not tested yet | Tested |
 
 This is a first beta. HDR and AV1 are not supported yet.
