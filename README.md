@@ -13,6 +13,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 ## What it does
 
 - **Finds your games** from Steam, Epic, GOG and Xbox, and your emulators. You can stream the whole desktop too.
+- **Keeps them all in one place.** Play a game right on your PC or stream it. Your last game comes first, and you can star your favorites and filter by store or console.
 - **Tests your graphics card** and picks the way to encode that works on it.
 - **Follows your network.** When it gets slower, the bitrate goes down so that the picture keeps moving.
 - **Keeps your game open** when you disconnect, so that you can go on where you stopped.
@@ -27,7 +28,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 **Windows 10 (1809 or newer) and Windows 11, 64-bit**
 
-1. Download `PortalOwl-Setup-0.2.1.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
+1. Download `PortalOwl-Setup-0.2.2.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
 2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
 3. Open Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
 
