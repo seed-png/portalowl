@@ -4,7 +4,7 @@
 
 Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type a PIN once, and start a game from the couch.
 
-**Play with [our Android app](https://play.google.com/store/apps/details?id=com.badassstudios.xbportal), out now on Google Play** for Android TV, Google TV, phones and tablets, or with [Moonlight](https://moonlight-stream.org). Fire TV is coming soon.
+**Play with [our Android app](https://play.google.com/store/apps/details?id=com.badassstudios.xbportal), out now on Google Play** for phones and tablets, or with [Moonlight](https://moonlight-stream.org), also on your TV. Our TV app is coming soon.
 
 **[Download the newest version](https://github.com/seed-png/portalowl/releases)** · [Setup guide](https://portalowl.com/pc-guide) · **[Website: portalowl.com](https://portalowl.com)**
 
@@ -30,7 +30,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 1. Download `PortalOwl-Setup-0.2.2.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
 2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
-3. Open our Android app or Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
+3. Open our Android app on your phone or tablet, or Moonlight on your TV, pick your PC, and type the PIN it shows into PortalOwl.
 
 **Linux**
 
