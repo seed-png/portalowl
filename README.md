@@ -4,7 +4,7 @@
 
 Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type a PIN once, and start a game from the couch.
 
-**It works with [Moonlight](https://moonlight-stream.org) today.** Our own app for Android TV, Google TV, Fire TV, phones and tablets is coming soon.
+**Play with [our Android app](https://play.google.com/store/apps/details?id=com.badassstudios.xbportal), out now on Google Play** for Android TV, Google TV, phones and tablets, or with [Moonlight](https://moonlight-stream.org). Fire TV is coming soon.
 
 **[Download the newest version](https://github.com/seed-png/portalowl/releases)** · [Setup guide](https://portalowl.com/pc-guide) · **[Website: portalowl.com](https://portalowl.com)**
 
@@ -30,7 +30,7 @@ Play your PC games on a TV, tablet or phone. Install it on your gaming PC, type 
 
 1. Download `PortalOwl-Setup-0.2.2.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
 2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
-3. Open Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
+3. Open our Android app or Moonlight on your TV, tablet or phone, pick your PC, and type the PIN it shows into PortalOwl.
 
 **Linux**
 
@@ -57,7 +57,7 @@ This is an early beta. HDR and AV1 are new in 0.2.0 and work on Windows only for
 - [PortalOwl compared with Sunshine](https://portalowl.com/guides/portalowl-vs-sunshine), including what it can't do yet
 - [All guides](https://portalowl.com/guides): Sunshine, Moonlight, Steam and Xbox
 - [Tawny](https://portalowl.com/tawny), our light browser for gamers
-- [The Android app](https://portalowl.com): coming soon, for your PC games and your Xbox
+- [The Android app on Google Play](https://play.google.com/store/apps/details?id=com.badassstudios.xbportal), for your PC games and your Xbox
 
 ## Is it open source?
 
