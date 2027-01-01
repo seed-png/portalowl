@@ -30,7 +30,7 @@
 
 **Windows 10 (1809 or newer) and Windows 11, 64-bit**
 
-1. Download `NightGenie-Setup-0.2.3.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
+1. Download `NightGenie-Setup-0.2.4.exe` from [Releases](https://github.com/seed-png/portalowl/releases) and open it.
 2. We don't pay for a certificate, so Windows says "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
 3. Open our Android app on your Fire TV, phone or tablet, or Moonlight on another TV, pick your PC, and type the PIN it shows into NightGenie.
 
