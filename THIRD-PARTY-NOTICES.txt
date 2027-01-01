@@ -1,7 +1,7 @@
-PortalOwl for PC - third-party notices
+NightGenie - third-party notices
 
 ----------------------------------------------------------------------------------------------------
-PortalOwl for PC contains or installs the components below. Each stays under its own licence. Where a licence offers a choice
+NightGenie contains or installs the components below. Each stays under its own licence. Where a licence offers a choice
 that includes MIT, we use it under MIT.
 
 ----------------------------------------------------------------------------------------------------
