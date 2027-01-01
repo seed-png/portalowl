@@ -1,0 +1,760 @@
+{
+ "data": [
+  {
+   "theme": "A-Touch-of-Glass",
+   "theme_url": "https://github.com/Scotty-Retro/ES-Theme-A-Touch-of-Glass",
+   "author": "Scotty-Retro",
+   "size": 2545,
+   "up_to_date": 1,
+   "last_update": "2023-04-30",
+   "screenshot": ""
+  },
+  {
+   "theme": "AI-HYPERTOCERA-THE-MINI-CAKE-TV",
+   "theme_url": "https://github.com/TheMiniCakeTV/AI-HYPERTOCERA-THE-MINI-CAKE-TV",
+   "author": "TheMiniCakeTV",
+   "size": 939,
+   "up_to_date": 1,
+   "last_update": "2026-12-04",
+   "screenshot": "https://raw.githubusercontent.com/TheMiniCakeTV/AI-HYPERTOCERA-THE-MINI-CAKE-TV/master/art/background/screenshots.jpg"
+  },
+  {
+   "theme": "Alekfull-ARTFLIX",
+   "theme_url": "https://github.com/fagnerpc/Alekfull-ARTFLIX",
+   "author": "fagnerpc",
+   "size": 410,
+   "up_to_date": 1,
+   "last_update": "2026-10-24",
+   "screenshot": "https://raw.githubusercontent.com/fagnerpc/Alekfull-ARTFLIX/master/assets/arts/screenshots.jpg"
+  },
+  {
+   "theme": "Alekfull-NX",
+   "theme_url": "https://github.com/fagnerpc/Alekfull-NX",
+   "author": "fagnerpc",
+   "size": 197,
+   "up_to_date": 1,
+   "last_update": "2023-01-18",
+   "screenshot": "https://i.imgur.com/bXwTTWs.jpg"
+  },
+  {
+   "theme": "Animatics-DX",
+   "theme_url": "https://github.com/Snapouille/es-theme-Animatics-DX",
+   "author": "Snapouille",
+   "size": 994,
+   "up_to_date": 1,
+   "last_update": "2026-12-12",
+   "screenshot": "https://raw.githubusercontent.com/Snapouille/es-theme-Animatics-DX/master/art/consoles/screenshots.png"
+  },
+  {
+   "theme": "animetaverse",
+   "theme_url": "https://github.com/riofriz/es-theme-animetaverse",
+   "author": "riofriz",
+   "size": 52,
+   "up_to_date": 1,
+   "last_update": "2026-08-09",
+   "screenshot": "https://i.imgur.com/LoP4rXj.png"
+  },
+  {
+   "theme": "ARCADEPLANET",
+   "theme_url": "https://github.com/EvilDindon/ES-THEME-ARCADEPLANET",
+   "author": "EvilDindon",
+   "size": 180,
+   "up_to_date": 1,
+   "last_update": "2026-07-19",
+   "screenshot": ""
+  },
+  {
+   "theme": "art-book-next-es",
+   "theme_url": "https://github.com/anthonycaccese/art-book-next-es",
+   "author": "anthonycaccese",
+   "size": 297,
+   "up_to_date": 1,
+   "last_update": "2026-03-12",
+   "screenshot": "https://github.com/anthonycaccese/art-book-next-es/assets/1454947/c0252388-2268-444c-ae3d-07f15b87a98c"
+  },
+  {
+   "theme": "ARTFLIX-Cobalto",
+   "theme_url": "https://github.com/galisteogames/ARTFLIX-Cobalto",
+   "author": "galisteogames",
+   "size": 607,
+   "up_to_date": 1,
+   "last_update": "2026-09-28",
+   "screenshot": "https://user-images.githubusercontent.com/69799468/144150994-61bf79ac-3965-4f50-bc41-1237888f4d32.png"
+  },
+  {
+   "theme": "atlas-es",
+   "theme_url": "https://github.com/mirko93s/atlas-es",
+   "author": "mirko93s",
+   "size": 110,
+   "up_to_date": 1,
+   "last_update": "2026-05-31",
+   "screenshot": "https://raw.githubusercontent.com/mirko93s/atlas-es/master/assets/preview/dark.png"
+  },
+  {
+   "theme": "AX-SlideMix",
+   "theme_url": "https://github.com/soaremicheledavid/ES-Theme-AX-SlideMix",
+   "author": "soaremicheledavid",
+   "size": 87,
+   "up_to_date": 1,
+   "last_update": "2024-03-07",
+   "screenshot": "https://github.com/soaremicheledavid/ES-Theme-AX-SlideMix/assets/157101299/4e5916fe-799b-48a7-8bef-a958af31765d"
+  },
+  {
+   "theme": "basic",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-basic",
+   "author": "lehcimcramtrebor",
+   "size": 532,
+   "up_to_date": 1,
+   "last_update": "2026-12-20",
+   "screenshot": "https://raw.githubusercontent.com/lehcimcramtrebor/es-theme-basic/master/screenshots/art.png"
+  },
+  {
+   "theme": "batocer-club-reloaded",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-batocer-club-reloaded",
+   "author": "lehcimcramtrebor",
+   "size": 941,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://raw.githubusercontent.com/lehcimcramtrebor/es-theme-batocer-club-reloaded/master/_inc/screenshots/screenshot01.png"
+  },
+  {
+   "theme": "batocera_pulse_theme",
+   "theme_url": "https://github.com/complicatiion/batocera_pulse_theme",
+   "author": "complicatiion",
+   "size": 75,
+   "up_to_date": 1,
+   "last_update": "2026-05-10",
+   "screenshot": "https://raw.githubusercontent.com/complicatiion/batocera_pulse_theme/main/preview/preview1.jpg"
+  },
+  {
+   "theme": "batox-theme",
+   "theme_url": "https://github.com/monteirohat/batox-theme",
+   "author": "monteirohat",
+   "size": 43,
+   "up_to_date": 1,
+   "last_update": "2027-01-01",
+   "screenshot": "https://raw.githubusercontent.com/monteirohat/batox-theme/main/docs/screenshots/home.jpg"
+  },
+  {
+   "theme": "BatWiiCera-theme",
+   "theme_url": "https://github.com/yiddifliddo/BatWiiCera-theme",
+   "author": "yiddifliddo",
+   "size": 31,
+   "up_to_date": 1,
+   "last_update": "2026-10-14",
+   "screenshot": "https://raw.githubusercontent.com/yiddifliddo/BatWiiCera-theme/master/preview.png"
+  },
+  {
+   "theme": "Bichromatic-Pads",
+   "theme_url": "https://github.com/DarrenCarol/Bichromatic-Pads",
+   "author": "DarrenCarol",
+   "size": 9,
+   "up_to_date": 1,
+   "last_update": "2021-09-22",
+   "screenshot": ""
+  },
+  {
+   "theme": "BrowBows-Heder",
+   "theme_url": "https://github.com/hedergim/es-theme-BrowBows-Heder",
+   "author": "hedergim",
+   "size": 1987,
+   "up_to_date": 1,
+   "last_update": "2022-07-14",
+   "screenshot": "https://i.ibb.co/gdD31xH/switch-teme.png"
+  },
+  {
+   "theme": "canvas-es",
+   "theme_url": "https://github.com/Siddy212/canvas-es",
+   "author": "Siddy212",
+   "size": 178,
+   "up_to_date": 1,
+   "last_update": "2025-12-18",
+   "screenshot": ""
+  },
+  {
+   "theme": "CarbonX",
+   "theme_url": "https://github.com/soaremicheledavid/ES-Theme-CarbonX",
+   "author": "soaremicheledavid",
+   "size": 9,
+   "up_to_date": 1,
+   "last_update": "2024-02-14",
+   "screenshot": "https://github.com/soaremicheledavid/ES-Theme-CarbonX/assets/157101299/df0bca5f-bdda-49a1-87ae-7ec25076e6fe"
+  },
+  {
+   "theme": "ckau-book",
+   "theme_url": "https://github.com/CkauNui/ckau-book",
+   "author": "CkauNui",
+   "size": 1149,
+   "up_to_date": 1,
+   "last_update": "2026-12-24",
+   "screenshot": "https://i.imgur.com/WSwrq1u.jpg"
+  },
+  {
+   "theme": "CleanUi",
+   "theme_url": "https://github.com/Kikk0s/CleanUi",
+   "author": "Kikk0s",
+   "size": 869,
+   "up_to_date": 1,
+   "last_update": "2024-08-14",
+   "screenshot": "https://i.imgur.com/gsf9J0q.png"
+  },
+  {
+   "theme": "colorful-simplified-es",
+   "theme_url": "https://github.com/anthonycaccese/colorful-simplified-es",
+   "author": "anthonycaccese",
+   "size": 34,
+   "up_to_date": 1,
+   "last_update": "2024-03-19",
+   "screenshot": "https://github.com/anthonycaccese/colorful-simplified-es/assets/1454947/baff46bf-4097-4a5c-996d-543b83812aac"
+  },
+  {
+   "theme": "comicscrap",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-comicscrap",
+   "author": "lehcimcramtrebor",
+   "size": 327,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": ""
+  },
+  {
+   "theme": "ComicScrapV2",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-ComicScrapV2",
+   "author": "lehcimcramtrebor",
+   "size": 228,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://user-images.githubusercontent.com/59354081/230708542-a73f2229-dd15-4dca-ad2c-96b9dcc3456d.png"
+  },
+  {
+   "theme": "DarkGames",
+   "theme_url": "https://github.com/GoldenGames320/ES-Theme-DarkGames",
+   "author": "GoldenGames320",
+   "size": 810,
+   "up_to_date": 1,
+   "last_update": "2026-12-10",
+   "screenshot": ""
+  },
+  {
+   "theme": "DynamicBox",
+   "theme_url": "https://github.com/JandersonJS/DynamicBox",
+   "author": "JandersonJS",
+   "size": 639,
+   "up_to_date": 1,
+   "last_update": "2026-10-17",
+   "screenshot": "https://raw.githubusercontent.com/JandersonJS/DynamicBox/master/main/background/screenshots.jpg"
+  },
+  {
+   "theme": "epicnoir",
+   "theme_url": "https://github.com/c64-dev/es-theme-epicnoir",
+   "author": "c64-dev",
+   "size": 30,
+   "up_to_date": 1,
+   "last_update": "2022-07-31",
+   "screenshot": "https://raw.githubusercontent.com/c64-dev/es-theme-epicnoir/master/_art/controllers/fixedscreen.png"
+  },
+  {
+   "theme": "ES-A-StarWars-Theme",
+   "theme_url": "https://github.com/soaremicheledavid/ES-A-StarWars-Theme",
+   "author": "soaremicheledavid",
+   "size": 44,
+   "up_to_date": 1,
+   "last_update": "2024-03-04",
+   "screenshot": "https://github.com/soaremicheledavid/ES-A-StarWars-Theme/assets/157101299/1416c3a8-2e45-4102-b20c-800489eff223"
+  },
+  {
+   "theme": "FakeXMB",
+   "theme_url": "https://github.com/JandersonJS/FakeXMB",
+   "author": "JandersonJS",
+   "size": 514,
+   "up_to_date": 1,
+   "last_update": "2025-12-21",
+   "screenshot": ""
+  },
+  {
+   "theme": "forever",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-forever",
+   "author": "lehcimcramtrebor",
+   "size": 188,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://raw.githubusercontent.com/lehcimcramtrebor/es-theme-forever/master/_assets/_screenshots/01.jpg"
+  },
+  {
+   "theme": "HEXA",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-HEXA",
+   "author": "lehcimcramtrebor",
+   "size": 634,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://user-images.githubusercontent.com/59354081/186826603-06c26e8e-1a23-484c-a6cd-dbddfc064e58.png"
+  },
+  {
+   "theme": "HEXA-HANDHELD",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-HEXA-HANDHELD",
+   "author": "lehcimcramtrebor",
+   "size": 80,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://user-images.githubusercontent.com/59354081/200111423-6e0ffa47-d0ea-44c8-9daa-028ad5db8be9.png"
+  },
+  {
+   "theme": "HUDGEM",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-HUDGEM",
+   "author": "lehcimcramtrebor",
+   "size": 608,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": ""
+  },
+  {
+   "theme": "Hypermax-Plus-PixN",
+   "theme_url": "https://github.com/PixelNostalgia/Hypermax-Plus-PixN",
+   "author": "PixelNostalgia",
+   "size": 1795,
+   "up_to_date": 1,
+   "last_update": "2026-11-09",
+   "screenshot": "https://imgur.com/Jqg5ARz.jpg"
+  },
+  {
+   "theme": "iconic-es",
+   "theme_url": "https://github.com/Delgan/iconic-es",
+   "author": "Delgan",
+   "size": 96,
+   "up_to_date": 1,
+   "last_update": "2026-12-12",
+   "screenshot": "https://raw.githubusercontent.com/Delgan/iconic-es/main/_preview/systems-view-dark-1.jpg"
+  },
+  {
+   "theme": "Immersive",
+   "theme_url": "https://github.com/DarrenCarol/Immersive",
+   "author": "DarrenCarol",
+   "size": 6,
+   "up_to_date": 1,
+   "last_update": "2021-09-22",
+   "screenshot": ""
+  },
+  {
+   "theme": "ImmersiveV2",
+   "theme_url": "https://github.com/DarrenCarol/ImmersiveV2",
+   "author": "DarrenCarol",
+   "size": 7,
+   "up_to_date": 1,
+   "last_update": "2026-10-26",
+   "screenshot": ""
+  },
+  {
+   "theme": "knulli",
+   "theme_url": "https://github.com/symbuzzer/es-theme-knulli",
+   "author": "symbuzzer",
+   "size": 25,
+   "up_to_date": 1,
+   "last_update": "2026-10-24",
+   "screenshot": "https://raw.githubusercontent.com/symbuzzer/es-theme-knulli/main/screenshots/system.png"
+  },
+  {
+   "theme": "Maximusbat-theme",
+   "theme_url": "https://github.com/MIKCPU/Maximusbat-theme",
+   "author": "MIKCPU",
+   "size": 2502,
+   "up_to_date": 1,
+   "last_update": "2026-12-07",
+   "screenshot": "https://i.imgur.com/GKZ9C4J.png"
+  },
+  {
+   "theme": "Meringue_Knulli",
+   "theme_url": "https://github.com/kthod861/Meringue_Knulli",
+   "author": "kthod861",
+   "size": 219,
+   "up_to_date": 1,
+   "last_update": "2026-05-12",
+   "screenshot": "https://raw.githubusercontent.com/kthod861/Meringue_ES_DE_Knulli/master/_inc/screenshot.jpg"
+  },
+  {
+   "theme": "MINIMA",
+   "theme_url": "https://github.com/soaremicheledavid/ES-Theme-MINIMA",
+   "author": "soaremicheledavid",
+   "size": 21,
+   "up_to_date": 1,
+   "last_update": "2024-03-07",
+   "screenshot": "https://github.com/soaremicheledavid/ES-Theme-MINIMA/assets/157101299/fd064dbc-a019-4d45-8ba8-2eac4b2c0cb1"
+  },
+  {
+   "theme": "minimal",
+   "theme_url": "https://github.com/crcerror/es-theme-minimal",
+   "author": "crcerror",
+   "size": 7,
+   "up_to_date": 1,
+   "last_update": "2026-10-03",
+   "screenshot": "https://i.imgur.com/KEEBkcO.png"
+  },
+  {
+   "theme": "Neon-BlastV1",
+   "theme_url": "https://github.com/Scotty-Retro/Neon-BlastV1",
+   "author": "Scotty-Retro",
+   "size": 8861,
+   "up_to_date": 1,
+   "last_update": "2023-08-10",
+   "screenshot": ""
+  },
+  {
+   "theme": "neutral",
+   "theme_url": "https://github.com/Mattersons/es-theme-neutral",
+   "author": "Mattersons",
+   "size": 38,
+   "up_to_date": 1,
+   "last_update": "2025-01-05",
+   "screenshot": "https://github.com/Mattersons/es-theme-neutral/assets/161895306/ba3184e3-f0cf-4a8c-9133-d24f6bf010a3"
+  },
+  {
+   "theme": "next-level-remix",
+   "theme_url": "https://github.com/ordovice/es-theme-next-level-remix",
+   "author": "ordovice",
+   "size": 370,
+   "up_to_date": 1,
+   "last_update": "2021-06-23",
+   "screenshot": ""
+  },
+  {
+   "theme": "next-pixel",
+   "theme_url": "https://github.com/SamYStudiO/es-theme-next-pixel",
+   "author": "SamYStudiO",
+   "size": 654,
+   "up_to_date": 1,
+   "last_update": "2024-05-09",
+   "screenshot": "https://raw.githubusercontent.com/SamYStudiO/es-theme-next-pixel/master/screenshots/1.png"
+  },
+  {
+   "theme": "Nomado-DX",
+   "theme_url": "https://github.com/Snapouille/Nomado-DX",
+   "author": "Snapouille",
+   "size": 538,
+   "up_to_date": 1,
+   "last_update": "2026-06-13",
+   "screenshot": ""
+  },
+  {
+   "theme": "NXE360",
+   "theme_url": "https://github.com/blunpai/NXE360",
+   "author": "blunpai",
+   "size": 587,
+   "up_to_date": 1,
+   "last_update": "2026-11-12",
+   "screenshot": "https://raw.githubusercontent.com/blunpai/NXE360/main/docs/screenshot-2026.10.20-08h50.11.png"
+  },
+  {
+   "theme": "OmegaDrive",
+   "theme_url": "https://github.com/Arcanthur/OmegaDrive",
+   "author": "Arcanthur",
+   "size": 132,
+   "up_to_date": 1,
+   "last_update": "2022-08-23",
+   "screenshot": ""
+  },
+  {
+   "theme": "one4all4one-fanartstar-bobmorane",
+   "theme_url": "https://github.com/BobMoraneRetro/one4all4one-fanartstar-bobmorane",
+   "author": "BobMoraneRetro",
+   "size": 1092,
+   "up_to_date": 1,
+   "last_update": "2026-11-17",
+   "screenshot": "https://raw.githubusercontent.com/BobMoraneRetro/one4all4one-fanartstar-bobmorane/master/_common/controllers/screenshots.png"
+  },
+  {
+   "theme": "one4all4one-hyperbat-bobmorane",
+   "theme_url": "https://github.com/BobMoraneRetro/one4all4one-hyperbat-bobmorane",
+   "author": "BobMoraneRetro",
+   "size": 2704,
+   "up_to_date": 1,
+   "last_update": "2026-10-11",
+   "screenshot": "https://raw.githubusercontent.com/BobMoraneRetro/one4all4one-hyperbat-bobmorane/master/_viewgame/mediatester/1080%20Avalanche%20(Europe)%20(En,Fr,De,Es,It)-screenshot.png"
+  },
+  {
+   "theme": "one4all4one-NESiCAxLive-bobmorane",
+   "theme_url": "https://github.com/BobMoraneRetro/one4all4one-NESiCAxLive-bobmorane",
+   "author": "BobMoraneRetro",
+   "size": 1474,
+   "up_to_date": 1,
+   "last_update": "2025-07-18",
+   "screenshot": ""
+  },
+  {
+   "theme": "p-10-menu-es",
+   "theme_url": "https://github.com/anthonycaccese/p-10-menu-es",
+   "author": "anthonycaccese",
+   "size": 1,
+   "up_to_date": 1,
+   "last_update": "2024-11-30",
+   "screenshot": ""
+  },
+  {
+   "theme": "Piboy_BT",
+   "theme_url": "https://github.com/Kikk0s/Piboy_BT",
+   "author": "Kikk0s",
+   "size": 9,
+   "up_to_date": 1,
+   "last_update": "2022-07-28",
+   "screenshot": "https://i.imgur.com/pPglGxv.png"
+  },
+  {
+   "theme": "PiStation-X",
+   "theme_url": "https://github.com/JandersonJS/es-theme-PiStation-X",
+   "author": "JandersonJS",
+   "size": 469,
+   "up_to_date": 1,
+   "last_update": "2025-11-08",
+   "screenshot": ""
+  },
+  {
+   "theme": "pixel",
+   "theme_url": "https://github.com/Redemp/es-theme-pixel",
+   "author": "Redemp",
+   "size": 6,
+   "up_to_date": 1,
+   "last_update": "2026-12-06",
+   "screenshot": "https://raw.githubusercontent.com/Redemp/es-theme-pixel/master/art/consoles/screenshots.png"
+  },
+  {
+   "theme": "platform",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-platform",
+   "author": "lehcimcramtrebor",
+   "size": 1188,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://raw.githubusercontent.com/lehcimcramtrebor/es-theme-platform/master/_assets/screen.png"
+  },
+  {
+   "theme": "PlayStation-X",
+   "theme_url": "https://github.com/pajarorrojo/es-theme-PlayStation-X",
+   "author": "pajarorrojo",
+   "size": 1020,
+   "up_to_date": 1,
+   "last_update": "2026-12-28",
+   "screenshot": "https://es-theme-playstation-x.tocapixels.com/42/05.jpg"
+  },
+  {
+   "theme": "PROJECT-NOSTALGIA",
+   "theme_url": "https://github.com/SandFox91/PROJECT-NOSTALGIA",
+   "author": "SandFox91",
+   "size": 8,
+   "up_to_date": 1,
+   "last_update": "2026-12-12",
+   "screenshot": "https://raw.githubusercontent.com/SandFox91/PROJECT-NOSTALGIA/main/u_screenshot_011.png"
+  },
+  {
+   "theme": "RBHS",
+   "theme_url": "https://github.com/Rogerio848484/es-theme-RBHS",
+   "author": "Rogerio848484",
+   "size": 2643,
+   "up_to_date": 1,
+   "last_update": "2022-10-13",
+   "screenshot": "https://raw.githubusercontent.com/Rogerio848484/es-theme-RBHS/master/ARTES/MOLDURAS%20VIDEO%20GAMELIST/BlackScreen.png"
+  },
+  {
+   "theme": "RCBX",
+   "theme_url": "https://github.com/lehcimcramtrebor/es-theme-RCBX",
+   "author": "lehcimcramtrebor",
+   "size": 195,
+   "up_to_date": 1,
+   "last_update": "2025-02-28",
+   "screenshot": "https://user-images.githubusercontent.com/59354081/197323526-68b65930-f007-41ed-8eac-8210e217a22a.png"
+  },
+  {
+   "theme": "RELOAD-",
+   "theme_url": "https://github.com/RobG66/es-theme-RELOAD-",
+   "author": "RobG66",
+   "size": 1449,
+   "up_to_date": 1,
+   "last_update": "2025-12-19",
+   "screenshot": "https://raw.githubusercontent.com/RobG66/es-theme-RELOAD-/master/art/video%20frames/black_screen.png"
+  },
+  {
+   "theme": "RETRO_LUX",
+   "theme_url": "https://github.com/EvilDindon/ES-THEME-RETRO_LUX",
+   "author": "EvilDindon",
+   "size": 189,
+   "up_to_date": 1,
+   "last_update": "2026-08-22",
+   "screenshot": "https://raw.githubusercontent.com/EvilDindon/ES-THEME-RETRO_LUX/master/_art/consoles/screenshots.png"
+  },
+  {
+   "theme": "RetroBat-ArcadeParadise",
+   "theme_url": "https://github.com/RetroHursty69/RetroBat-ArcadeParadise",
+   "author": "RetroHursty69",
+   "size": 1201,
+   "up_to_date": 1,
+   "last_update": "2024-06-09",
+   "screenshot": ""
+  },
+  {
+   "theme": "RetroBat-ComicPop",
+   "theme_url": "https://github.com/RetroHursty69/RetroBat-ComicPop",
+   "author": "RetroHursty69",
+   "size": 616,
+   "up_to_date": 1,
+   "last_update": "2024-04-05",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-CosmicRiseRB",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-CosmicRiseRB",
+   "author": "RetroHursty69",
+   "size": 523,
+   "up_to_date": 1,
+   "last_update": "2022-10-03",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-Crescendo",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-Crescendo",
+   "author": "RetroHursty69",
+   "size": 2456,
+   "up_to_date": 1,
+   "last_update": "2022-10-09",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-HeyChromeyRB",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-HeyChromeyRB",
+   "author": "RetroHursty69",
+   "size": 1267,
+   "up_to_date": 1,
+   "last_update": "2022-10-03",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-Monochrome",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-Monochrome",
+   "author": "RetroHursty69",
+   "size": 490,
+   "up_to_date": 1,
+   "last_update": "2022-11-07",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-SuperSweetRB",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-SuperSweetRB",
+   "author": "RetroHursty69",
+   "size": 564,
+   "up_to_date": 1,
+   "last_update": "2022-10-03",
+   "screenshot": ""
+  },
+  {
+   "theme": "Retrobat-UniflyeredRB",
+   "theme_url": "https://github.com/RetroHursty69/Retrobat-UniflyeredRB",
+   "author": "RetroHursty69",
+   "size": 889,
+   "up_to_date": 1,
+   "last_update": "2022-10-03",
+   "screenshot": ""
+  },
+  {
+   "theme": "retrofix",
+   "theme_url": "https://github.com/20GotoTen/es-theme-retrofix",
+   "author": "20GotoTen",
+   "size": 92,
+   "up_to_date": 1,
+   "last_update": "2025-10-13",
+   "screenshot": "https://raw.githubusercontent.com/20GotoTen/es-theme-retrofix/master/_inc/screenshot/Main%20menu.png"
+  },
+  {
+   "theme": "retrofix-mini",
+   "theme_url": "https://github.com/20GotoTen/es-theme-retrofix-mini",
+   "author": "20GotoTen",
+   "size": 85,
+   "up_to_date": 1,
+   "last_update": "2025-12-31",
+   "screenshot": "https://raw.githubusercontent.com/20GotoTen/es-theme-retrofix-mini/main/_inc/screenshot/reposcreen.png"
+  },
+  {
+   "theme": "retrorama-ce",
+   "theme_url": "https://github.com/lipebello/es-theme-retrorama-ce",
+   "author": "lipebello",
+   "size": 243,
+   "up_to_date": 1,
+   "last_update": "2024-11-30",
+   "screenshot": ""
+  },
+  {
+   "theme": "riescade_platform",
+   "theme_url": "https://github.com/marcoriesco/riescade_platform",
+   "author": "marcoriesco",
+   "size": 425,
+   "up_to_date": 1,
+   "last_update": "2025-04-09",
+   "screenshot": "https://raw.githubusercontent.com/marcoriesco/riescade_platform/master/resources/_screenshots/emulators.jpg"
+  },
+  {
+   "theme": "RVGM-BT-Theme",
+   "theme_url": "https://github.com/Darknior/RVGM-BT-Theme",
+   "author": "Darknior",
+   "size": 271,
+   "up_to_date": 1,
+   "last_update": "2025-05-02",
+   "screenshot": "https://raw.githubusercontent.com/Darknior/RVGM-BT-Theme/master/_art/gameView/bg-game-right-fullscreen.png"
+  },
+  {
+   "theme": "Sheezie2Clean",
+   "theme_url": "https://github.com/Sheezie/Sheezie2Clean",
+   "author": "Sheezie",
+   "size": 261,
+   "up_to_date": 1,
+   "last_update": "2025-08-31",
+   "screenshot": "https://user-images.githubusercontent.com/116600451/197632964-6eb5b106-48ff-4bf8-8ba3-f2ed3f01ec71.jpg"
+  },
+  {
+   "theme": "Simple_Life",
+   "theme_url": "https://github.com/DarrenCarol/Simple_Life",
+   "author": "DarrenCarol",
+   "size": 6,
+   "up_to_date": 1,
+   "last_update": "2021-10-06",
+   "screenshot": ""
+  },
+  {
+   "theme": "Super-Retroboy",
+   "theme_url": "https://github.com/KALEL1981/es-theme-Super-Retroboy",
+   "author": "KALEL1981",
+   "size": 2,
+   "up_to_date": 1,
+   "last_update": "2021-11-11",
+   "screenshot": ""
+  },
+  {
+   "theme": "techdweeb-es",
+   "theme_url": "https://github.com/anthonycaccese/techdweeb-es",
+   "author": "anthonycaccese",
+   "size": 1,
+   "up_to_date": 1,
+   "last_update": "2026-10-28",
+   "screenshot": ""
+  },
+  {
+   "theme": "tiled",
+   "theme_url": "https://github.com/GeekRhapsody/es-theme-tiled",
+   "author": "GeekRhapsody",
+   "size": 148,
+   "up_to_date": 1,
+   "last_update": "2026-05-27",
+   "screenshot": "https://raw.githubusercontent.com/GeekRhapsody/es-theme-tiled/main/screenshots/systemcarousel.png"
+  },
+  {
+   "theme": "ultimate-museum-kollection",
+   "theme_url": "https://github.com/Nouredine16/ultimate-museum-kollection",
+   "author": "Nouredine16",
+   "size": 2776,
+   "up_to_date": 1,
+   "last_update": "2026-12-16",
+   "screenshot": "https://github.com/Snapouille/es-theme-Animatics-DX/assets/105559045/5c31f5f7-9877-46ff-a206-7de7875e11ee"
+  },
+  {
+   "theme": "zmax",
+   "theme_url": "https://github.com/marcelobarpp/es-theme-zmax",
+   "author": "marcelobarpp",
+   "size": 1162,
+   "up_to_date": 1,
+   "last_update": "2027-01-01",
+   "screenshot": "https://i.imgur.com/5JSN7pa.png"
+  }
+ ]
+}
